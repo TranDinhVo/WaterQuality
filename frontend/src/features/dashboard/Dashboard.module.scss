@@ -1,0 +1,278 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.dashboard {
+  .dashboard-header {
+    margin-bottom: $spacing-xl;
+
+    h2 {
+      margin-bottom: $spacing-xs;
+    }
+
+    .dashboard-subtitle {
+      color: $text-secondary;
+      font-size: $font-size-base;
+      margin: 0;
+    }
+  }
+
+  .dashboard-loading {
+    @include flex-center;
+    min-height: 400px;
+  }
+}
+
+// Statistics Cards
+.statistics-row {
+  margin-bottom: $spacing-lg;
+
+  .stat-card {
+    border-radius: $border-radius-lg;
+    border: 1px solid rgba(0, 0, 0, 0.03); // Subtle border
+    transition: all $transition-base;
+    overflow: hidden; // For background effects
+    height: 100%; // Ensure equal height
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: $shadow-lg; // Deeper shadow
+      border-color: transparent;
+    }
+
+    .ant-statistic {
+      .ant-statistic-title {
+        color: $text-secondary;
+        font-size: $font-size-base;
+        font-weight: $font-weight-medium;
+        margin-bottom: $spacing-md;
+      }
+
+      .ant-statistic-content {
+        @include flex-between;
+        align-items: center; // Center vertically
+
+        .ant-statistic-content-value {
+          font-size: 32px; // Much larger number
+          font-weight: 700;
+          color: $text-primary;
+        }
+
+        .ant-statistic-content-prefix {
+          margin-right: 0; // Reset
+          order: 2; // Move icon to the right
+          
+          .stat-icon {
+            font-size: 28px;
+            padding: 12px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.9;
+
+            &.water {
+              color: $primary-color;
+              background-color: rgba($primary-color, 0.1);
+            }
+
+            &.report {
+              color: #722ed1;
+              background-color: rgba(114, 46, 209, 0.1);
+            }
+
+            &.alert {
+              color: $danger-color;
+              background-color: rgba($danger-color, 0.1);
+            }
+          }
+        }
+
+        .trend {
+          font-size: $font-size-sm;
+          font-weight: $font-weight-semibold;
+          padding: 4px 8px;
+          border-radius: 20px;
+          display: inline-flex;
+          align-items: center;
+          
+          &.up {
+            color: $success-color;
+            background-color: rgba($success-color, 0.1);
+          }
+
+          &.down {
+            color: $danger-color;
+            background-color: rgba($danger-color, 0.1);
+          }
+
+          .anticon {
+            margin-right: 4px;
+            font-size: 10px;
+          }
+        }
+      }
+    }
+
+    .stat-footer {
+      margin-top: $spacing-lg;
+      padding-top: $spacing-sm;
+      border-top: 1px solid $border-light;
+      color: $text-tertiary;
+      font-size: $font-size-sm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    &.quality-summary {
+      .ant-card-body {
+        padding: 0; // Remove default padding to style custom grid
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .quality-items {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        
+        .quality-item {
+          flex: 1;
+          display: flex;
+          align-items: center;
+          padding: $spacing-md $spacing-lg;
+          border-bottom: 1px solid $border-light;
+          transition: background-color $transition-fast;
+
+          &:last-child {
+            border-bottom: none;
+            border-radius: 0 0 $border-radius-lg $border-radius-lg;
+          }
+          
+          &:first-child {
+             border-radius: $border-radius-lg $border-radius-lg 0 0;
+          }
+
+          &:hover {
+            background-color: $gray-1;
+          }
+
+          .icon {
+            font-size: 24px;
+            margin-right: $spacing-md;
+            
+            &.safe { color: $success-color; }
+            &.warning { color: $warning-color; }
+            &.danger { color: $danger-color; }
+          }
+
+          .info {
+            flex: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .label {
+              font-size: $font-size-base;
+              color: $text-secondary;
+              font-weight: $font-weight-medium;
+            }
+
+            .value {
+              font-size: 20px;
+              font-weight: 700;
+              color: $text-primary;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Charts
+.charts-row {
+  margin-bottom: $spacing-lg;
+
+  .chart-card {
+    border-radius: $border-radius-lg;
+    height: 100%;
+
+    .ant-card-head {
+      border-bottom: 1px solid $border-light;
+
+      .chart-period {
+        color: $text-tertiary;
+        font-size: $font-size-sm;
+        font-weight: $font-weight-normal;
+      }
+    }
+
+    .ant-card-body {
+      padding: $spacing-lg;
+    }
+  }
+}
+
+// Recent Data
+.recent-row {
+  .recent-card {
+    border-radius: $border-radius-lg;
+
+    .ant-card-head {
+      border-bottom: 1px solid $border-light;
+    }
+
+    .ant-table {
+      .ant-table-tbody > tr {
+        cursor: pointer;
+
+        &:hover {
+          background: $gray-2;
+        }
+      }
+    }
+  }
+}
+
+// Responsive
+@include mobile {
+  .dashboard {
+    .statistics-row {
+      .stat-card {
+        .ant-statistic {
+          .ant-statistic-content {
+            .ant-statistic-content-value {
+              font-size: $font-size-xxl;
+            }
+
+            .ant-statistic-content-prefix {
+              .stat-icon {
+                font-size: 32px;
+              }
+            }
+          }
+        }
+
+        &.quality-summary {
+          .quality-items {
+            .quality-item {
+              .icon {
+                font-size: 24px;
+              }
+
+              .info {
+                .value {
+                  font-size: $font-size-lg;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+

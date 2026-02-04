@@ -1,0 +1,33 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.quality-list {
+  .page-header {
+    @include flex-between;
+    margin-bottom: $spacing-xl;
+    flex-wrap: wrap;
+    gap: $spacing-md;
+
+    .header-left {
+      h2 {
+        margin-bottom: $spacing-xs;
+      }
+
+      p {
+        color: var(--text-secondary, $text-secondary);
+        margin: 0;
+      }
+    }
+  }
+
+  .filter-card {
+    margin-bottom: $spacing-lg;
+    border-radius: $border-radius-lg;
+  }
+
+  .table-card {
+    border-radius: $border-radius-lg;
+  }
+}
+
+

@@ -1,0 +1,86 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.notificationList {
+  width: 360px;
+  max-height: 480px;
+  @include flex-column;
+  background: $bg-container;
+  border-radius: $border-radius-lg;
+  box-shadow: $shadow-lg;
+
+  .notificationHeader {
+    @include flex-between;
+    padding: $spacing-md $spacing-lg;
+    border-bottom: 1px solid $border-light;
+
+    .headerLeft {
+      @include flex-center;
+      gap: $spacing-sm;
+      font-weight: $font-weight-semibold;
+      color: $text-primary;
+    }
+  }
+
+  .notificationBody {
+    flex: 1;
+    overflow-y: auto;
+    @include custom-scrollbar;
+
+    :global(.ant-list-item) {
+      padding: $spacing-md $spacing-lg;
+      border-bottom: 1px solid $border-light;
+      cursor: pointer;
+      transition: background $transition-fast;
+
+      &:hover {
+        background: $gray-2;
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+
+  .notificationItem {
+    .notificationContent {
+      @include flex-start;
+      gap: $spacing-md;
+      width: 100%;
+
+      .notificationIcon {
+        font-size: 20px;
+      }
+
+      .notificationText {
+        @include flex-column;
+        gap: $spacing-xs;
+        flex: 1;
+
+        .notificationMessage {
+          font-size: $font-size-sm;
+          @include line-clamp(2);
+        }
+
+        .notificationTime {
+          font-size: $font-size-sm;
+        }
+      }
+    }
+  }
+  
+  .unread {
+    background: rgba($primary-color, 0.05);
+    
+    &:hover {
+      background: rgba($primary-color, 0.1);
+    }
+  }
+
+  .notificationFooter {
+    padding: $spacing-sm;
+    border-top: 1px solid $border-light;
+    text-align: center;
+  }
+}

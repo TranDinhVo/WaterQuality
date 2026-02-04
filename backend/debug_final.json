@@ -1,0 +1,84 @@
+{
+  "constraints": [
+    {
+      "TABLE_NAME": "reports",
+      "CONSTRAINT_NAME": "PK__reports__3213E83FB696ED1D",
+      "CONSTRAINT_TYPE": "PRIMARY KEY"
+    },
+    {
+      "TABLE_NAME": "reports",
+      "CONSTRAINT_NAME": "UQ__reports__357D4CF933D9E43B",
+      "CONSTRAINT_TYPE": "UNIQUE"
+    },
+    {
+      "TABLE_NAME": "reports",
+      "CONSTRAINT_NAME": "FK_reports_reporter",
+      "CONSTRAINT_TYPE": "FOREIGN KEY"
+    },
+    {
+      "TABLE_NAME": "reports",
+      "CONSTRAINT_NAME": "FK_reports_source",
+      "CONSTRAINT_TYPE": "FOREIGN KEY"
+    },
+    {
+      "TABLE_NAME": "reports",
+      "CONSTRAINT_NAME": "FK_reports_assignee",
+      "CONSTRAINT_TYPE": "FOREIGN KEY"
+    },
+    {
+      "TABLE_NAME": "reports",
+      "CONSTRAINT_NAME": "CHK_reports_priority",
+      "CONSTRAINT_TYPE": "CHECK"
+    },
+    {
+      "TABLE_NAME": "reports",
+      "CONSTRAINT_NAME": "CHK_reports_status",
+      "CONSTRAINT_TYPE": "CHECK"
+    }
+  ],
+  "uniqueKeys": [
+    {
+      "TableName": "reports",
+      "IndexName": "PK__reports__3213E83FB696ED1D",
+      "ColumnName": "id"
+    },
+    {
+      "TableName": "reports",
+      "IndexName": "UQ__reports__357D4CF933D9E43B",
+      "ColumnName": "code"
+    }
+  ],
+  "triggers": [
+    {
+      "TriggerName": "tr_reports_insert",
+      "TableName": "reports"
+    }
+  ],
+  "matchingRows": [
+    {
+      "id": "20000000-0000-0000-0005-000000000019",
+      "code": "BC000019",
+      "reported_by": "00000000-0000-0000-0003-000000000004",
+      "water_source_id": null,
+      "latitude": 10.9589,
+      "longitude": 106.8456,
+      "province": "Đ?ng Nai",
+      "district": "Biên H?a",
+      "description": "Nước sông có màu lạ",
+      "image_url": null,
+      "priority_level": "medium",
+      "priority_score": 42,
+      "keyword_score": 0,
+      "nearby_reports_score": 0,
+      "history_score": 0,
+      "status": "checked",
+      "assigned_to": null,
+      "processing_notes": null,
+      "reported_at": "2026-01-26T02:05:15.790Z",
+      "processed_at": null,
+      "completed_at": null,
+      "created_at": "2026-01-27T02:05:15.790Z",
+      "updated_at": "2026-01-27T02:05:15.790Z"
+    }
+  ]
+}

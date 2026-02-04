@@ -1,0 +1,59 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.threshold-management {
+  .page-header {
+    @include flex-between;
+    margin-bottom: $spacing-xl;
+
+    .header-left {
+      h2 {
+        margin-bottom: $spacing-xs;
+      }
+
+      p {
+        color: var(--text-secondary, $text-secondary);
+        margin: 0;
+      }
+    }
+  }
+
+  .info-card {
+    margin-bottom: $spacing-lg;
+    border-radius: $border-radius-lg;
+    background: $warning-water-bg;
+    border-color: $warning-color;
+
+    p {
+      margin: 0;
+      color: var(--text-primary, $text-primary);
+
+      strong {
+        color: $warning-color;
+      }
+    }
+  }
+
+  .table-card {
+    border-radius: $border-radius-lg;
+
+    .ant-table {
+      .ant-table-thead > tr > th {
+        text-align: center;
+        font-weight: $font-weight-semibold;
+      }
+
+      .ant-table-tbody > tr > td {
+        text-align: center;
+      }
+    }
+  }
+}
+
+.dark .threshold-management {
+  .info-card {
+    background: rgba(250, 173, 20, 0.1);
+  }
+}
+
+

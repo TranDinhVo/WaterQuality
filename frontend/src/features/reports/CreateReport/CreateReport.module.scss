@@ -1,0 +1,62 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.create-report {
+  max-width: 900px;
+  margin: 0 auto;
+
+  .page-header {
+    margin-bottom: $spacing-xl;
+  }
+
+  .create-card {
+    border-radius: $border-radius-lg;
+
+    h2 {
+      margin-bottom: $spacing-xs;
+    }
+
+    .subtitle {
+      color: $text-secondary;
+      margin-bottom: $spacing-xl;
+    }
+
+    .steps {
+      margin-bottom: $spacing-xxl;
+    }
+
+    .step-content {
+      animation: fadeIn 0.3s ease-in;
+    }
+
+    .confirm-card {
+      border-radius: $border-radius-md;
+      background: $gray-2;
+
+      p {
+        margin-bottom: $spacing-sm;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+
+      strong {
+        color: $text-primary;
+      }
+    }
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+

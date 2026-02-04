@@ -1,0 +1,39 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.loading-screen {
+  @include flex-center;
+  min-height: 400px;
+  
+  &.fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--bg-base, $bg-base);
+    z-index: 9999;
+  }
+
+  .loading-content {
+    @include flex-center;
+    flex-direction: column;
+    gap: $spacing-xl;
+
+    .loading-logo {
+      font-size: 80px;
+      animation: float 2s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+  }
+}
+
+

@@ -1,0 +1,93 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.profilePage {
+  .profileCard {
+    border-radius: $border-radius-lg;
+    text-align: center;
+    padding: $spacing-lg;
+    background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+
+    .profileAvatar {
+      position: relative;
+      display: inline-block;
+      margin-bottom: $spacing-lg;
+
+      :global(.ant-avatar) {
+        border: 4px solid #fff;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      }
+
+      .avatarUploadBtn {
+        position: absolute;
+        bottom: 5px;
+        right: 5px;
+        background: $primary-color;
+        color: white;
+        border: 3px solid white;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        width: 36px;
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &:hover {
+          background: $primary-light;
+          transform: scale(1.1);
+        }
+      }
+    }
+
+    .profileInfo {
+      margin-bottom: $spacing-lg;
+
+      h4 {
+        margin-bottom: $spacing-xs;
+        font-size: 1.5rem;
+        color: $text-primary;
+      }
+
+      .profileRole {
+        color: $primary-color;
+        margin: 0;
+        font-weight: 500;
+        text-transform: capitalize;
+      }
+    }
+
+    :global(.ant-descriptions) {
+      text-align: left;
+      
+      :global(.ant-descriptions-item-label) {
+        font-weight: $font-weight-medium;
+        color: $text-secondary;
+      }
+      
+      :global(.ant-descriptions-item-content) {
+        color: $text-primary;
+        font-weight: 500;
+      }
+    }
+  }
+
+  .settingsCard {
+    border-radius: $border-radius-lg;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    
+    :global(.ant-tabs-tab) {
+      font-weight: 500;
+    }
+    
+    :global(.ant-form-item-label) > label {
+      font-weight: 500;
+      color: $text-primary;
+    }
+    
+    :global(.ant-input),
+    :global(.ant-input-password) {
+      border-radius: $border-radius-md;
+    }
+  }
+}

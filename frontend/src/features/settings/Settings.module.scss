@@ -1,0 +1,25 @@
+.settings-page {
+  max-width: 1000px;
+
+  .page-description {
+    color: #8c8c8c;
+    margin-bottom: 24px;
+  }
+
+  .settings-card {
+    margin-bottom: 16px;
+
+    .ant-card-head-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .settings-actions {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid #f0f0f0;
+  }
+}
+

@@ -1,0 +1,10 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.search-filters {
+  padding: $spacing-lg;
+  background: var(--bg-container, $bg-container);
+  border-radius: $border-radius-lg;
+  margin-bottom: $spacing-lg;
+}
+

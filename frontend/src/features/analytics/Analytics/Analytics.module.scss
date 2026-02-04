@@ -1,0 +1,44 @@
+.analytics-page {
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    .header-left {
+      h2 {
+        margin-bottom: 4px;
+      }
+
+      p {
+        color: #8c8c8c;
+        margin: 0;
+      }
+    }
+  }
+
+  .stats-row {
+    margin-bottom: 16px;
+  }
+
+  .charts-row {
+    margin-bottom: 16px;
+  }
+
+  .chart-card {
+    height: 100%;
+
+    .ant-card-head-title {
+      font-weight: 600;
+    }
+  }
+}
+
+.analytics-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}

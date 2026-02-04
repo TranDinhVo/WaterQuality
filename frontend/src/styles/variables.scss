@@ -1,0 +1,137 @@
+// Colors - Water Quality Theme
+$primary-color: #1890ff;
+$primary-light: #40a9ff;
+$primary-dark: #096dd9;
+
+$success-color: #52c41a;
+$success-light: #73d13d;
+$success-dark: #389e0d;
+
+$warning-color: #faad14;
+$warning-light: #ffc53d;
+$warning-dark: #d48806;
+
+$danger-color: #ff4d4f;
+$danger-light: #ff7875;
+$danger-dark: #cf1322;
+
+// Quality Rating Colors
+$safe-color: #52c41a;
+$safe-bg: #f6ffed;
+$safe-border: #b7eb8f;
+
+$warning-water-color: #faad14;
+$warning-water-bg: #fffbe6;
+$warning-water-border: #ffe58f;
+
+$danger-water-color: #ff4d4f;
+$danger-water-bg: #fff1f0;
+$danger-water-border: #ffccc7;
+
+// Priority Colors
+$priority-low: #8c8c8c;
+$priority-medium: #1890ff;
+$priority-high: #faad14;
+$priority-urgent: #ff4d4f;
+
+// Gray Scale
+$gray-1: #ffffff;
+$gray-2: #fafafa;
+$gray-3: #f5f5f5;
+$gray-4: #f0f0f0;
+$gray-5: #d9d9d9;
+$gray-6: #bfbfbf;
+$gray-7: #8c8c8c;
+$gray-8: #595959;
+$gray-9: #434343;
+$gray-10: #262626;
+$gray-11: #1f1f1f;
+$gray-12: #141414;
+$gray-13: #000000;
+
+// Text Colors
+$text-primary: rgba(0, 0, 0, 0.85);
+$text-secondary: rgba(0, 0, 0, 0.65);
+$text-tertiary: rgba(0, 0, 0, 0.45);
+$text-disabled: rgba(0, 0, 0, 0.25);
+
+// Background Colors
+$bg-base: #ffffff;
+$bg-layout: #f0f2f5;
+$bg-container: #ffffff;
+
+// Border Colors
+$border-color: #d9d9d9;
+$border-light: #f0f0f0;
+$border-dark: #434343;
+
+// Shadow
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.03), 
+            0 1px 6px -1px rgba(0, 0, 0, 0.02), 
+            0 2px 4px 0 rgba(0, 0, 0, 0.02);
+$shadow-md: 0 3px 6px -4px rgba(0, 0, 0, 0.12), 
+            0 6px 16px 0 rgba(0, 0, 0, 0.08), 
+            0 9px 28px 8px rgba(0, 0, 0, 0.05);
+$shadow-lg: 0 6px 16px -8px rgba(0, 0, 0, 0.08), 
+            0 9px 28px 0 rgba(0, 0, 0, 0.05), 
+            0 12px 48px 16px rgba(0, 0, 0, 0.03);
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-xxl: 48px;
+
+// Border Radius
+$border-radius-sm: 2px;
+$border-radius-md: 4px;
+$border-radius-lg: 8px;
+$border-radius-xl: 16px;
+
+// Font Sizes
+$font-size-sm: 12px;
+$font-size-base: 14px;
+$font-size-lg: 16px;
+$font-size-xl: 20px;
+$font-size-xxl: 24px;
+
+// Font Weights
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Line Heights
+$line-height-base: 1.5715;
+$line-height-tight: 1.35;
+$line-height-relaxed: 1.75;
+
+// Z-Index Layers
+$z-index-dropdown: 1000;
+$z-index-modal: 1050;
+$z-index-notification: 1100;
+$z-index-tooltip: 1150;
+
+// Transitions
+$transition-fast: 0.15s ease-in-out;
+$transition-base: 0.3s ease-in-out;
+$transition-slow: 0.45s ease-in-out;
+
+// Breakpoints
+$breakpoint-xs: 480px;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-xxl: 1600px;
+
+// Layout
+$header-height: 64px;
+$sidebar-width: 256px;
+$sidebar-collapsed-width: 80px;
+$footer-height: 64px;
+
+// Container
+$container-max-width: 1200px;

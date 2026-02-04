@@ -1,0 +1,7 @@
+Columns:
+- id (varchar, NOT NULL)
+- parent_id (varchar, NULL)
+- level (varchar, NOT NULL)
+- code (varchar, NOT NULL)
+- name (nvarchar, NOT NULL)
+- created_at (datetime, NOT NULL)

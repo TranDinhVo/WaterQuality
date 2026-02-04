@@ -1,0 +1,31 @@
+.sourceForm {
+  max-width: 900px;
+  margin: 0 auto;
+
+  :global {
+    .ant-card-head {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      
+      .ant-card-head-title {
+        color: white;
+        font-size: 20px;
+        font-weight: 600;
+      }
+    }
+
+    .ant-form-item-label > label {
+      font-weight: 500;
+    }
+
+    .ant-btn-primary {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border: none;
+      
+      &:hover {
+        opacity: 0.9;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      }
+    }
+  }
+}

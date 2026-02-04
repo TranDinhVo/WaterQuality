@@ -1,0 +1,79 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.recent-alerts-card {
+  border-radius: $border-radius-lg;
+  height: 100%;
+
+  .ant-card-head {
+    border-bottom: 1px solid $border-light;
+  }
+
+  .ant-card-body {
+    padding: 0;
+  }
+
+  .ant-list-item {
+    padding: $spacing-md $spacing-lg;
+    border-bottom: 1px solid $border-light;
+    cursor: pointer;
+    transition: background $transition-fast;
+
+    &:hover {
+      background: $gray-2;
+    }
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  .alert-item {
+    .alert-content {
+      width: 100%;
+
+      .alert-header {
+        @include flex-start;
+        gap: $spacing-sm;
+        margin-bottom: $spacing-xs;
+
+        .severity-tag {
+          font-size: $font-size-sm;
+          margin: 0;
+        }
+      }
+
+      .alert-message {
+        color: $text-primary;
+        font-size: $font-size-base;
+        font-weight: $font-weight-medium;
+        margin-bottom: $spacing-sm;
+        @include line-clamp(2);
+      }
+
+      .alert-footer {
+        @include flex-between;
+        font-size: $font-size-sm;
+        color: $text-tertiary;
+
+        .alert-source {
+          @include text-ellipsis;
+          flex: 1;
+          margin-right: $spacing-sm;
+        }
+
+        .alert-time {
+          @include flex-center;
+          gap: 4px;
+          white-space: nowrap;
+
+          .anticon {
+            font-size: 12px;
+          }
+        }
+      }
+    }
+  }
+}
+
+

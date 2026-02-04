@@ -1,0 +1,75 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.report-list {
+  .page-header {
+    @include flex-between;
+    margin-bottom: $spacing-xl;
+    flex-wrap: wrap;
+    gap: $spacing-md;
+
+    .header-left {
+      h2 {
+        margin-bottom: $spacing-xs;
+      }
+
+      p {
+        color: $text-secondary;
+        margin: 0;
+      }
+    }
+
+    .header-right {
+      @include flex-end;
+    }
+  }
+
+  .filter-card {
+    margin-bottom: $spacing-lg;
+    border-radius: $border-radius-lg;
+  }
+
+  .table-card {
+    border-radius: $border-radius-lg;
+
+    .report-code {
+      font-weight: $font-weight-semibold;
+      color: $primary-color;
+    }
+
+    .location-info {
+      @include flex-start;
+      gap: $spacing-xs;
+
+      .location-icon {
+        color: $primary-color;
+      }
+    }
+
+    .time-info {
+      @include flex-start;
+      gap: $spacing-xs;
+      color: $text-secondary;
+    }
+  }
+}
+
+// Responsive
+@include mobile {
+  .report-list {
+    .page-header {
+      .header-left,
+      .header-right {
+        width: 100%;
+      }
+
+      .header-right {
+        .ant-btn {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+
+

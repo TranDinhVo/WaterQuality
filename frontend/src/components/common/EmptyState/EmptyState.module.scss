@@ -1,0 +1,41 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.empty-state {
+  @include flex-center;
+  flex-direction: column;
+  padding: $spacing-xxl;
+  text-align: center;
+
+  .empty-image {
+    max-width: 200px;
+    margin-bottom: $spacing-lg;
+    opacity: 0.5;
+  }
+
+  .empty-icon {
+    font-size: 80px;
+    color: $text-tertiary;
+    margin-bottom: $spacing-lg;
+  }
+
+  .empty-title {
+    font-size: $font-size-xl;
+    font-weight: $font-weight-semibold;
+    color: var(--text-primary, $text-primary);
+    margin-bottom: $spacing-sm;
+  }
+
+  .empty-description {
+    font-size: $font-size-base;
+    color: var(--text-secondary, $text-secondary);
+    margin-bottom: $spacing-lg;
+    max-width: 400px;
+  }
+
+  .empty-action {
+    margin-top: $spacing-md;
+  }
+}
+
+

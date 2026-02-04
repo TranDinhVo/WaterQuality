@@ -1,0 +1,37 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.input-quality {
+  max-width: 1000px;
+  margin: 0 auto;
+
+  .page-header {
+    margin-bottom: $spacing-xl;
+  }
+
+  .input-card {
+    border-radius: $border-radius-lg;
+
+    .card-header {
+      @include flex-start;
+      gap: $spacing-lg;
+      margin-bottom: $spacing-xl;
+
+      .header-icon {
+        font-size: 48px;
+        color: $primary-color;
+      }
+
+      h2 {
+        margin-bottom: $spacing-xs;
+      }
+
+      p {
+        color: $text-secondary;
+        margin: 0;
+      }
+    }
+  }
+}
+
+

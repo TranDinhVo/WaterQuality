@@ -1,0 +1,107 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.login-page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.login-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); // Slightly stronger shadow
+  border-radius: 12px;
+  background: #fff;
+  border: none;
+
+  :global(.ant-card-body) {
+    padding: 40px;
+  }
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 32px; // Reduced margin
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+
+    .logo-icon {
+      font-size: 40px; // Slightly smaller
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin: 0;
+      color: $primary-color; // Use primary color for brand
+    }
+  }
+
+  h2 {
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.45);
+    font-weight: normal;
+    margin-bottom: 8px;
+  }
+
+  p {
+    color: rgba(0, 0, 0, 0.45);
+    margin: 0;
+    font-size: 14px;
+  }
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+
+  .forgot-link {
+    color: $primary-color;
+    &:hover {
+      color: $primary-light;
+    }
+  }
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 16px;
+  color: rgba(0, 0, 0, 0.65);
+
+  a {
+    color: $primary-color;
+    font-weight: 600;
+    margin-left: 4px;
+
+    &:hover {
+      color: $primary-light;
+    }
+  }
+}
+
+.login-info {
+  text-align: center;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #f0f0f0;
+  color: rgba(0, 0, 0, 0.25);
+  font-size: 12px;
+
+  p {
+    margin: 4px 0;
+  }
+}
+
+

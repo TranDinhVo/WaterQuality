@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Thành phố Hà Nội",
+    "code": "01",
+    "division_type": "thành phố trung ương",
+    "codename": "thanh_pho_ha_noi",
+    "phone_code": 24,
+    "districts": [
+      {
+        "name": "Quận Ba Đình",
+        "code": "001",
+        "division_type": "quận",
+        "codename": "quan_ba_dinh",
+        "wards": [
+          {
+            "name": "Phường Phúc Xá",
+            "code": "00001",
+            "division_type": "phường",
+            "codename": "phuong_phuc_xa"
+          },
+          {
+            "name": "Phường Trúc Bạch",
+            "code": "00004",
+            "division_type": "phường",
+            "codename": "phuong_truc_bach"
+          }
+        ]
+      },
+      {
+        "name": "Quận Hoàn Kiếm",
+        "code": "002",
+        "division_type": "quận",
+        "codename": "quan_hoan_kiem",
+        "wards": [
+            {
+                "name": "Phường Phúc Tân",
+                "code": "00025",
+                "division_type": "phường",
+                "codename": "phuong_phuc_tan"
+            }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Thành phố Hồ Chí Minh",
+    "code": "79",
+    "division_type": "thành phố trung ương",
+    "codename": "thanh_pho_ho_chi_minh",
+    "phone_code": 28,
+    "districts": [
+      {
+        "name": "Quận 1",
+        "code": "760",
+        "division_type": "quận",
+        "codename": "quan_1",
+        "wards": [
+          {
+            "name": "Phường Bến Nghé",
+            "code": "26734",
+            "division_type": "phường",
+            "codename": "phuong_ben_nghe"
+          },
+          {
+            "name": "Phường Bến Thành",
+            "code": "26740",
+            "division_type": "phường",
+            "codename": "phuong_ben_thanh"
+          }
+        ]
+      },
+      {
+        "name": "Quận 3",
+        "code": "770",
+        "division_type": "quận",
+        "codename": "quan_3",
+        "wards": [
+            {
+                "name": "Phường Võ Thị Sáu",
+                "code": "27100",
+                "division_type": "phường",
+                "codename": "phuong_vo_thi_sau"
+            }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.source-map {
+  .page-header {
+    @include flex-between;
+    margin-bottom: $spacing-lg;
+  }
+
+  .map-card {
+    border-radius: $border-radius-lg;
+    position: relative;
+
+    .map-legend {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      background: white;
+      padding: $spacing-md;
+      border-radius: $border-radius-md;
+      box-shadow: $shadow-md;
+      z-index: 1000;
+
+      .legend-item {
+        @include flex-start;
+        gap: $spacing-sm;
+        margin-bottom: $spacing-xs;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        img {
+          width: 20px;
+          height: 30px;
+        }
+
+        span {
+          font-size: $font-size-sm;
+        }
+      }
+    }
+  }
+
+  .marker-popup {
+    h4 {
+      margin-bottom: $spacing-xs;
+    }
+
+    p {
+      margin-bottom: $spacing-xs;
+      color: $text-secondary;
+    }
+  }
+}
+
+.dark .source-map {
+  .map-legend {
+    background: var(--bg-container);
+    color: var(--text-primary);
+  }
+}
+
+

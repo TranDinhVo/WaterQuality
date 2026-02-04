@@ -1,0 +1,35 @@
+.virtual-list-container {
+  overflow-y: auto;
+  overflow-x: hidden;
+  
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  &::-webkit-scrollbar-track {
+    background: #f0f0f0;
+  }
+  
+  &::-webkit-scrollbar-thumb {
+    background: #bfbfbf;
+    border-radius: 4px;
+    
+    &:hover {
+      background: #8c8c8c;
+    }
+  }
+}
+
+.dark .virtual-list-container {
+  &::-webkit-scrollbar-track {
+    background: #1f1f1f;
+  }
+  
+  &::-webkit-scrollbar-thumb {
+    background: #434343;
+    
+    &:hover {
+      background: #595959;
+    }
+  }
+}

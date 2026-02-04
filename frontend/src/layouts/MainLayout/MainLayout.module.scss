@@ -1,0 +1,260 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+// Top level container for the layout
+.mainLayout {
+  min-height: 100vh;
+}
+
+// Sidebar container
+// Sidebar container
+.siteSider {
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+  background: #001529; // Force dark background
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 100;
+  
+  // Override Ant Design default background and structure
+  :global(.ant-layout-sider-children) {
+    background-color: #001529 !important;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+}
+
+// Logo area
+.logo {
+  flex-shrink: 0;
+  height: $header-height;
+  display: flex;
+  align-items: center;
+  justify-content: center; // Default centered
+  padding: 0 $spacing-md;
+  overflow: hidden;
+  transition: all 0.2s;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: #001529;
+
+  &.collapsed {
+    padding: 0;
+    justify-content: center;
+  }
+
+  .logoIcon {
+    font-size: 24px;
+    margin-right: 12px;
+    transition: all 0.2s;
+  }
+
+  .logoText {
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    white-space: nowrap;
+    opacity: 1;
+    transition: opacity 0.3s;
+  }
+
+  .logoImg {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    margin-right: 12px;
+    transition: all 0.2s;
+  }
+  
+  &.collapsed .logoImg {
+    margin-right: 0;
+  }
+  
+  // Hide text when collapsed logic handles in wrapper but CSS can help text fade
+}
+
+// Sidebar Menu
+.sidebarMenu {
+  flex: 1;
+  overflow-y: auto;
+  border-right: none;
+  padding: $spacing-md 0;
+  background: transparent;
+
+  :global {
+    .ant-menu {
+      background: transparent;
+    }
+    
+    .ant-menu-item,
+    .ant-menu-submenu-title {
+      width: calc(100% - #{$spacing-md}) !important;
+      margin: 4px $spacing-sm !important;
+      border-radius: $border-radius-md;
+      transition: all 0.3s ease;
+      color: rgba(255, 255, 255, 0.65);
+
+      &:hover {
+        color: #fff !important;
+        background: rgba(255, 255, 255, 0.1) !important;
+      }
+    }
+
+    .ant-menu-item-selected {
+      background: linear-gradient(90deg, rgba($primary-color, 0.8) 0%, rgba($primary-color, 0.2) 100%) !important;
+      color: #fff !important;
+      box-shadow: 0 4px 12px rgba($primary-color, 0.2);
+
+      &::after {
+        display: none; // Remove default border-right
+      }
+    }
+
+    .ant-menu-submenu-selected .ant-menu-submenu-title {
+        color: $primary-light !important;
+    }
+  }
+}
+
+.sidebarFooter {
+  flex-shrink: 0;
+  padding: $spacing-md;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.2);
+  
+  .userProfile {
+     margin-bottom: 12px;
+     color: rgba(255, 255, 255, 0.85);
+     font-size: 14px;
+     display: flex;
+     align-items: center;
+     gap: 8px;
+     overflow: hidden;
+     
+     span {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+     }
+  }
+  
+  .logoutBtn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    color: $danger-color;
+    width: 100%;
+    
+    &:hover {
+      color: $danger-light !important;
+      background: rgba(255, 255, 255, 0.05);
+    }
+  }
+  
+  &.collapsed {
+    padding: 12px 8px;
+    .logoutBtn {
+      justify-content: center;
+    }
+  }
+}
+
+.siteLayout {
+  background: $bg-layout;
+  margin-left: 256px; // Add margin to account for fixed sidebar
+  transition: all 0.2s;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  // When sidebar is collapsed (if needed in future, current Sidebar implementation handles collapse internally but structure might need adjustment)
+  &.collapsed {
+    margin-left: 80px; 
+  }
+}
+
+.siteHeader {
+  @include flex-between;
+  background: $bg-container;
+  padding: 0 $spacing-lg;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  height: $header-height;
+
+  .headerLeft {
+    .triggerBtn {
+      font-size: 18px;
+      width: 64px;
+      height: 64px;
+    }
+  }
+
+  .headerRight {
+    .notificationBtn {
+      font-size: 18px;
+      width: 40px;
+      height: 40px;
+    }
+
+    .userInfo {
+      @include flex-center;
+      gap: $spacing-sm;
+      cursor: pointer;
+      padding: $spacing-sm $spacing-md;
+      border-radius: $border-radius-md;
+      transition: background $transition-fast;
+
+      &:hover {
+        background: $gray-2;
+      }
+
+      .userName {
+        font-weight: $font-weight-medium;
+        color: $text-primary;
+
+        @media (max-width: 768px) {
+          display: none;
+        }
+      }
+    }
+  }
+}
+
+.siteContent {
+  margin: $spacing-lg;
+  min-height: calc(100vh - #{$header-height} - #{$footer-height} - #{$spacing-lg * 2});
+
+  .contentWrapper {
+    animation: fadeIn 0.3s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+.siteFooter {
+  text-align: center;
+  background: $bg-container;
+  border-top: 1px solid $border-light;
+}
+
+// Responsive
+@include mobile {
+  .siteContent {
+    margin: $spacing-md;
+  }
+
+  .siteHeader {
+    padding: 0 $spacing-md;
+  }
+}

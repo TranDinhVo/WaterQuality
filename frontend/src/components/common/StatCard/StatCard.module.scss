@@ -1,0 +1,68 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.stat-card {
+  border-radius: $border-radius-lg;
+  transition: all $transition-base;
+
+  &.clickable {
+    cursor: pointer;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: $shadow-md;
+    }
+  }
+
+  .stat-content {
+    @include flex-between;
+    gap: $spacing-lg;
+
+    .stat-icon {
+      font-size: 48px;
+      flex-shrink: 0;
+    }
+
+    .stat-info {
+      flex: 1;
+
+      .ant-statistic {
+        .ant-statistic-title {
+          color: var(--text-secondary, $text-secondary);
+          font-size: $font-size-sm;
+          margin-bottom: $spacing-sm;
+        }
+
+        .ant-statistic-content {
+          font-size: $font-size-xxl;
+          font-weight: $font-weight-bold;
+          color: var(--text-primary, $text-primary);
+        }
+      }
+
+      .stat-trend {
+        @include flex-start;
+        gap: $spacing-xs;
+        margin-top: $spacing-sm;
+        font-size: $font-size-sm;
+        font-weight: $font-weight-medium;
+
+        &.up {
+          color: $success-color;
+        }
+
+        &.down {
+          color: $danger-color;
+        }
+
+        .trend-label {
+          color: var(--text-tertiary, $text-tertiary);
+          font-weight: $font-weight-normal;
+          margin-left: $spacing-xs;
+        }
+      }
+    }
+  }
+}
+
+

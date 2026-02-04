@@ -1,0 +1,47 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.source-detail {
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-xl;
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: $spacing-md;
+
+      :global(.ant-typography) {
+        margin: 0;
+      }
+    }
+  }
+
+  .source-detail-loading {
+    @include flex-center;
+    min-height: 400px;
+  }
+
+  .info-card,
+  .map-card,
+  .quality-card,
+  .reports-card {
+    border-radius: $border-radius-lg;
+    margin-bottom: $spacing-lg;
+  }
+
+  .coordinates {
+    font-family: monospace;
+    color: var(--text-tertiary, $text-tertiary);
+    font-size: $font-size-sm;
+  }
+
+  .report-time {
+    color: var(--text-tertiary, $text-tertiary);
+    font-size: $font-size-sm;
+  }
+}
+
+
